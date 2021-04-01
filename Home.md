@@ -1,1 +1,1 @@
-# Welcome to the FACE LOG wiki!
+Welcome to the **FACE LOG** wiki!
